@@ -3,11 +3,11 @@
 Summary:	Python library for working with RDF
 Name:		python-%{oname}
 Version:	7.6.0
-Release:	1
+Release:	2
 Source0:	https://files.pythonhosted.org/packages/42/ff/00084798ba8d21f9e79044c4b8e56d0fca4bb7dd428ae693bcbfdbaa4a06/rdflib-%{version}.tar.gz
 License:	BSD-3-Clause
 Group:		Development/Python
-URL:		https://rdflib.net/
+URL:		https://pypi.org/project/rdflib
 BuildSystem:	python
 BuildArch:	noarch
 BuildRequires:	python%{pyver}dist(pip)
